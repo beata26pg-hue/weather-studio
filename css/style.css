@@ -132,7 +132,7 @@ body .storm::after {
     z-index: 9999;
     pointer-events: none;
     background-image: url("../assets/images/rain_bg.png");
-    animation: storm 10s linear infinite;
+    animation: storm 1s linear infinite;
 
 }
 
