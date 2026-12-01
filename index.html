@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="no">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Animasjon">
+    <title>Værvindu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <header></header>
+
+    <main class="container">
+        <div class="panel">
+            <div class="logo">
+                <a href="./" class="hre">
+                    <img src="./assets/icons/weather-studio-logo.svg" alt="logo"></a>
+            </div>
+            <h1>Velg været Everyone</h1>
+            <p class="intro-text">
+                Trykk på en knapp og se været skifte.
+            </p>
+            <div class="btn-group">
+                <button class="weather-btn btn-sun active">
+                    <img src="./assets/icons/sunny.svg" alt="sol" width="36" height="36">
+                    <span>Sol</span>
+                </button>
+                <button class=" weather-btn btn-rain"><img src="./assets/icons/rain.svg" alt="rain" width="36"
+                        height="36">
+                    <span>Rain</span></button>
+                <button class="weather-btn btn-snow"><img src="./assets/icons/snow.svg" alt="snø" width="36"
+                        height="36">
+                    <span>Snø</span></button>
+                <button class=" weather-btn btn-storm"><img src="./assets/icons/storm.svg" alt="storm" width="36"
+                        height="36">
+                    <span>Storm</span></button>
+            </div>
+        </div>
+        <div>
+            <div class=" window">
+                <div class="window-img">
+                    <div class="glowing-sun"></div>
+                    <div class="lightning"></div>
+                </div>
+                <div class="weather-img"></div>
+            </div>
+
+        </div>
+    </main>
+    <script>
+        const weatherImg = document.querySelector(".weather-img");
+        const weatherClasses = ["sun", "rain", "storm", "snow"];
+
+        function setWeather(weather) {
+            weatherImg.classList.remove(...weatherClasses);
+            weatherImg.classList.add(weather);
+
+        }
+
+        document.querySelector(".btn-sun").addEventListener("click", () => setWeather("sun"));
+        document.querySelector(".btn-rain").addEventListener("click", () => setWeather("rain"));
+        document.querySelector(".btn-storm").addEventListener("click", () => setWeather("storm"));
+        document.querySelector(".btn-snow").addEventListener("click", () => setWeather("snow"));
+    </script>
+</body>
+<footer>
+
+
+</html>
